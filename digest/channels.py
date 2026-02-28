@@ -1,0 +1,15 @@
+channels = [
+    "kurilkarestoratorov",
+    "HoReCaGO_school_Rostov",
+    "dmitry_levitsky",
+    "juristvrestorane",
+    "NeRestorani",
+    "the_restorator",
+    "endorestorator",
+    "foodtechonline",
+    "streamcoffeelive",
+    "iiko_russia",
+    "Baza_Restoratora",
+    "rkeeper_team",
+    "helprestaurant",
+]

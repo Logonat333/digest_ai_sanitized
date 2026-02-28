@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+transformers
+python-telegram-bot>=20.0
+openai
+torch
